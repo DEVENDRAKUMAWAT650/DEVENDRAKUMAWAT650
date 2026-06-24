@@ -4,11 +4,6 @@
 <h3 align="center">
 AWS AI/ML Intern · Full Stack Developer · AI Engineer
 </h3>
-</h1>
-
-<h3 align="center">
-AWS AI/ML Intern · Full Stack Developer · AI Engineer
-</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/devendra-kumawat-16a20129b/">

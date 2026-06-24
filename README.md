@@ -1,5 +1,9 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Devendra+Kumawat;AWS+AI%2FML+Intern;AI+%7C+Cloud+%7C+Full+Stack+Developer;Building+Intelligent+Systems" alt="Typing SVG" />
+  <h1 align="center">Hi 👋, I'm Devendra Kumawat</h1>
+
+<h3 align="center">
+AWS AI/ML Intern · Full Stack Developer · AI Engineer
+</h3>
 </h1>
 
 <h3 align="center">

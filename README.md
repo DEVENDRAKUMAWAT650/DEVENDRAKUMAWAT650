@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Hi+I%27m+Devendra+Kumawat;AI%2FML+Engineer;AI+and+Full+Stack+Developer;Building+RAG+Systems+and+AI+Applications;Always+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=8B5CF6&center=true&vCenter=true&width=800&lines=Hi+%F0%9F%91%8B%2C+I%27m+Devendra+Kumawat;AI%2FML+Engineer;AI+and+Full+Stack+Developer;Building+RAG+Systems+and+AI+Applications;Always+Learning" alt="Typing SVG" />
 </h1>
 
 <h3 align="center">
@@ -114,17 +114,7 @@ Production-grade Retrieval-Augmented Generation system featuring:
 
 ---
 
-### 🎬 Movie Recommendation System
 
-Content-based recommendation engine built using:
-
-* Python
-* Scikit-Learn
-* Pandas
-* Cosine Similarity
-* Feature Engineering
-
----
 
 ## 📜 Certifications
 
@@ -136,18 +126,6 @@ Content-based recommendation engine built using:
 
 ---
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DEVENDRAKUMAWAT650&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=DEVENDRAKUMAWAT650&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEVENDRAKUMAWAT650&layout=compact&theme=tokyonight" />
-</p>
-
----
 
 <h3 align="center">
 🚀 Building AI-Powered Solutions • Cloud Native Systems • Intelligent Applications

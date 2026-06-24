@@ -1,34 +1,154 @@
-# Hi there, I'm Devendra! 👋
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&pause=1000&color=8B5CF6&center=true&vCenter=true&width=750&lines=Hi+👋,+I'm+Devendra+Kumawat;AWS+AI%2FML+Intern;AI+%7C+Cloud+%7C+Full+Stack+Developer;Building+Intelligent+Systems" alt="Typing SVG" />
+</h1>
 
-### 👨‍💻 About Me
-- 🚀 I'm currently working on exciting projects and learning new technologies.
-- 📚 Continuous learner and passionate about building clean code.
-- 💬 Ask me about web development, open source, or tech in general.
+<h3 align="center">
+AWS AI/ML Intern · Full Stack Developer · AI Engineer
+</h3>
 
----
-
-### 🛠️ Tech Stack & Skills
-<p align="left">
-  <!-- Frontend -->
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  
-  <!-- Backend / Tools -->
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="NodeJS" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</p>
-
----
-
-### 📊 GitHub Stats
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DEVENDRAKUMAWAT650&show_icons=true&theme=radial&hide_border=true" alt="Devendra's GitHub Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEVENDRAKUMAWAT650&layout=compact&theme=radial&hide_border=true" alt="Top Languages" width="48%" />
+  <a href="https://www.linkedin.com/in/devendra-kumawat-16a20129b/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:kumawatdevendra576@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+  <a href="https://github.com/DEVENDRAKUMAWAT650">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=DEVENDRAKUMAWAT650&theme=radial&hide_border=true" alt="GitHub Streak" />
+  <img src="https://komarev.com/ghpvc/?username=DEVENDRAKUMAWAT650&label=Profile+Views&color=8B5CF6&style=flat" />
 </p>
+
+---
+
+## 🚀 About Me
+
+* 💼 AWS AI/ML Intern at **Grras Solutions Pvt. Ltd.**
+* 🎓 B.Tech Computer Science (Artificial Intelligence) @ **Arya College of Engineering**
+* 📊 Current CGPA: **8.9/10**
+* 🤖 Passionate about **Artificial Intelligence, Machine Learning, RAG Systems, and LLM Applications**
+* ☁️ Hands-on experience with **AWS Cloud Services (EC2, S3, IAM, Lambda, SQS, RDS)**
+* ⚡ Building scalable APIs using **FastAPI**, **PostgreSQL**, **Redis**, and **Docker**
+* 🌱 Exploring **Agentic AI**, **Advanced RAG Architectures**, **Vector Databases**, and **MLOps**
+* 🎯 Focused on solving real-world problems using AI and Cloud Engineering
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,sql" />
+</p>
+
+### ⚙️ Frameworks & Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs" />
+</p>
+
+### 🤖 AI / Machine Learning
+
+<p>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch" />
+</p>
+
+**Also Working With:**
+
+* LangChain
+* Scikit-Learn
+* Pandas
+* NumPy
+* RAG Pipelines
+* Vector Databases
+
+### 🗄️ Databases
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,redis" />
+</p>
+
+### ☁️ Cloud & DevOps
+
+<p>
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github" />
+</p>
+
+---
+
+## 💼 Experience
+
+### AWS AI/ML Intern — Grras Solutions Pvt. Ltd.
+
+* Developed AI/ML solutions using Python and AWS Services
+* Worked with EC2, S3, IAM, Lambda, SQS and RDS
+* Built scalable REST APIs using FastAPI
+* Collaborated using Git & GitHub workflows
+
+### Python Developer Intern — LinuxWorld Informatics Pvt. Ltd.
+
+* Developed Python automation solutions
+* Worked in Linux environments
+* Optimized backend modules and scripts
+* Built practical software engineering skills
+
+---
+
+## 🏆 Featured Projects
+
+### 🤖 RAG Chatbot
+
+Production-grade Retrieval-Augmented Generation system featuring:
+
+* FastAPI
+* LangChain
+* Qdrant Vector Database
+* Redis Caching
+* Mistral LLM
+* Opik Monitoring
+* Docker Deployment
+
+---
+
+### 🎬 Movie Recommendation System
+
+Content-based recommendation engine built using:
+
+* Python
+* Scikit-Learn
+* Pandas
+* Cosine Similarity
+* Feature Engineering
+
+---
+
+## 📜 Certifications
+
+* Fundamentals of Object Oriented Programming — IIT Roorkee (NPTEL)
+* Problem Solving & Innovation (Advanced) — Wadhwani Foundation
+* Python Training Certification — LinuxWorld Informatics
+* AWS AI Practitioner *(In Progress)*
+* Data Science Certification *(In Progress)*
+
+---
+
+## 📈 GitHub Stats
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DEVENDRAKUMAWAT650&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=DEVENDRAKUMAWAT650&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEVENDRAKUMAWAT650&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+<h3 align="center">
+🚀 Building AI-Powered Solutions • Cloud Native Systems • Intelligent Applications
+</h3>

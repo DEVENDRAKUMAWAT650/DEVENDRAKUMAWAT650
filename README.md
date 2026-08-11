@@ -28,7 +28,7 @@ AWS AI/ML Intern · Full Stack Developer · AI Engineer
 
 * 💼 AWS AI/ML Intern at **Grras Solutions Pvt. Ltd.**
 * 🎓 B.Tech Computer Science (Artificial Intelligence) @ **Arya College of Engineering**
-* 📊 Current CGPA: **8.9/10**
+* 📊 Current CGPA: **9.3/10**
 * 🤖 Passionate about **Artificial Intelligence, Machine Learning, RAG Systems, and LLM Applications**
 * ☁️ Hands-on experience with **AWS Cloud Services (EC2, S3, IAM, Lambda, SQS, RDS)**
 * ⚡ Building scalable APIs using **FastAPI**, **PostgreSQL**, **Redis**, and **Docker**
